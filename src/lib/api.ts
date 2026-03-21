@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'https://selectionway.examsaathi.site';
+const BASE_URL = 'https://selectionwayvipstudyapi.vercel.app';
 
 export const api = axios.create({
   baseURL: BASE_URL,
